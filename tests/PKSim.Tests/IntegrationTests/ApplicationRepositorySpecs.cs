@@ -43,7 +43,9 @@ namespace PKSim.IntegrationTests
       {
          foreach (var applicationBuilder in _result)
          {
-            if (applicationBuilder.Name.StartsWith("Oral") || applicationBuilder.IsNamed(CoreConstants.Application.Name.IntravenousBolus))
+            if (applicationBuilder.Name.StartsWith("Oral") ||
+                applicationBuilder.IsNamed(CoreConstants.Application.Name.IntravenousBolus) ||
+                applicationBuilder.IsNamed(CoreConstants.Application.Name.Sublingual))
                continue;
 
             applicationBuilder.Parameter(CoreConstants.Parameters.APPLICATION_RATE).ShouldNotBeNull();

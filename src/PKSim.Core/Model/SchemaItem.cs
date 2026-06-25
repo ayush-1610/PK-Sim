@@ -56,7 +56,7 @@ namespace PKSim.Core.Model
 
       public bool IsUserDefined => ApplicationType == ApplicationTypes.UserDefined;
 
-      public bool IsIV => ApplicationType == ApplicationTypes.Intravenous || ApplicationType == ApplicationTypes.IntravenousBolus;
+      public bool IsIV => ApplicationType == ApplicationTypes.Intravenous || ApplicationType == ApplicationTypes.IntravenousBolus || ApplicationType == ApplicationTypes.Sublingual;
 
       public virtual IParameter StartTime => this.Parameter(Constants.Parameters.START_TIME);
 

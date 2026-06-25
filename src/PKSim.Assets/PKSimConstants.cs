@@ -1833,6 +1833,7 @@ namespace PKSim.Assets
          public static readonly string Intravenous = "Intravenous Infusion";
          public static readonly string IntravenousBolus = "Intravenous Bolus";
          public static readonly string Oral = "Oral";
+         public static readonly string Sublingual = "Sublingual";
          public static readonly string SimpleProtocolMode = "Simple protocol";
          public static readonly string AdvancedProtocolMode = "Advanced protocol";
          public static readonly string Dose = "Dose";

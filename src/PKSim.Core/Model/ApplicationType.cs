@@ -11,6 +11,7 @@ namespace PKSim.Core.Model
       public static ApplicationType IntravenousBolus = create(CoreConstants.Application.Name.IntravenousBolus, CoreConstants.Application.Route.Intravenous, PKSimConstants.UI.IntravenousBolus);
       public static ApplicationType Intravenous = create(CoreConstants.Application.Name.Intravenous, CoreConstants.Application.Route.Intravenous, PKSimConstants.UI.Intravenous);
       public static ApplicationType Oral = create(CoreConstants.Application.Name.Oral, CoreConstants.Application.Route.Oral, PKSimConstants.UI.Oral, needsFormulation:true);
+      public static ApplicationType Sublingual = create(CoreConstants.Application.Name.Sublingual, CoreConstants.Application.Route.Sublingual, PKSimConstants.UI.Sublingual);
       public static ApplicationType UserDefined = create(CoreConstants.Application.Name.UserDefined, CoreConstants.Application.Route.UserDefined, PKSimConstants.UI.UserDefined, needsFormulation: true, userDefined:true);
 
       public static ApplicationType ByName(string applicationTypeName)
